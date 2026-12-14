@@ -52,6 +52,15 @@ not retained. Of that, **4,999,100,700 OCN** was burned in the transaction
 above, leaving roughly **749 OCN** of dust in the wallet (plus the 0.01 OCN
 network fee). The founder wallet is thereby emptied of its premine.
 
+One part of that earlier dispersal is still held, and is named here so the
+accounting is complete: **1,000 OCN** went from the premine wallet to the NEXUS
+bridge's custody vault (`eb0d34c00a52d6a7855f759cc1e9efa2e9c347e8`) at block
+#641, before the burn, as a buffer for the network fees the vault pays when it
+releases OCN. It backs no wOCN, and the bridge operator holds the vault's key.
+Checked on-chain 2026-12-14: the vault held 1,019.99 OCN, that buffer less
+one 0.01 OCN release fee, plus the 20 OCN locked for the 20 wOCN in
+circulation.
+
 **The premine address is not frozen, and its balance is not still 749 OCN.**
 It remains an ordinary wallet, and it has gone on earning ordinary mining
 rewards since the burn like any other address pointing a miner at the chain
